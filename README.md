@@ -22,7 +22,13 @@
 
 ## 🧑‍💻 About Me
 
-🌐 **[View my Portfolio](https://vishnuportfolio-opal.vercel.app/)**
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-58A6FF?style=for-the-badge&labelColor=0D1117)](https://vishnuportfolio-opal.vercel.app/)
+[![Projects](https://img.shields.io/badge/🚀%20Projects-See%20Below-A371F7?style=for-the-badge&labelColor=0D1117)](#-my-projects)
+[![Resume](https://img.shields.io/badge/📄%20Resume-Download-FF6B6B?style=for-the-badge&labelColor=0D1117)](https://github.com/vishnukallam/vishnukallam/blob/main/Kallam%20Vishnu%20Vardhan%20Reddy.pdf)
+
+</div>
 
 ```
 Name:       Kallam Vishnu Vardhan Reddy
@@ -63,6 +69,10 @@ Interests:  Web Dev, AI/ML, Open Source, Anime 🍙, Exploring New Technologies
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-Google-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ---
@@ -106,7 +116,12 @@ A web-based coding environment enabling users to write, compile, and execute pro
 Implemented execution engines to securely run Python and Java programs with interactive input/output handling.  
 Added features such as file management, package installation, visual output rendering, and cloud deployment support using Vercel, Render, and Docker.
 
-🔗 **Live Demo:** https://onlinecompilerplatform.vercel.app
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/🔗%20Live%20Demo-Open-2EA043?style=for-the-badge)](https://onlinecompilerplatform.vercel.app)
 
 ---
 
@@ -117,7 +132,12 @@ Built an interactive live map with real-time location updates, smart interest ma
 Implemented encrypted persistent messaging, live unread notifications, and mutual connection-based chat.  
 Integrated turn-by-turn navigation, place search, dropped pins, and dynamic route tracking for real-world interaction.
 
-🔗 **Live Demo:** https://demographic-social-app-4.vercel.app
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/🔗%20Live%20Demo-Open-2EA043?style=for-the-badge)](https://demographic-social-app-4.vercel.app)
 
 ---
 
@@ -128,7 +148,13 @@ Built a responsive frontend using React, Vite, Tailwind CSS, and Material 3 desi
 Implemented a scalable backend using Node.js, Express, PostgreSQL (Neon) with secure JWT authentication and Google OAuth 2.0.  
 Deployed the application using Vercel, Render, and Neon Cloud, focusing on performance, security, and a modern user experience for hardware product purchasing.
 
-🔗 **Live Demo:** https://hardware-products.vercel.app
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/🔗%20Live%20Demo-Open-2EA043?style=for-the-badge)](https://hardware-products.vercel.app)
 
 ---
 
@@ -147,6 +173,19 @@ Deployed the application using Vercel, Render, and Neon Cloud, focusing on perfo
     </td>
   </tr>
 </table>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vishnukallam&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnukallam&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=vishnukallam&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
 
 ---
 
