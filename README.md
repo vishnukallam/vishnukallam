@@ -1,4 +1,4 @@
-<img width="100" height="100" alt="favicon" src="https://github.com/user-attachments/assets/f484b845-2729-4729-9308-aeaaee8238b9" /><!-- this is the header animation-->
+<!-- this is the header animation-->
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 ---
 
 ## 🧑‍💻 About Me
-[![Portfolio](https://vishnuportfolio-opal.vercel.app/)]
+[!Portfolio](https://vishnuportfolio-opal.vercel.app/)
 ```
 Name:      Kallam Vishnu Vardhan Reddy.
 Intrested: Data Analyst.
